@@ -1,0 +1,19 @@
+{
+    auto_https off
+    admin off
+}
+
+:{$PORT:3000} {
+    encode zstd gzip
+    root * /srv
+
+    header {
+        X-Content-Type-Options nosniff
+        Referrer-Policy strict-origin-when-cross-origin
+        Content-Security-Policy "default-src 'none'; img-src data:; style-src 'unsafe-inline'; base-uri 'none'; frame-ancestors 'none'"
+    }
+
+    respond /health "OK" 200
+    rewrite /FTN-Distribution-Offline.html /index.html
+    file_server
+}
