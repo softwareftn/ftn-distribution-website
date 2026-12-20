@@ -171,6 +171,13 @@ p { line-height: 1.55; }
 @media (min-width: 38rem) {
   .partner-commitments, .partner-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+    /* Trade memberships and transparent launch tariff */
+    .membership-grid{display:grid;grid-template-columns:1fr;gap:16px;margin:24px 0 32px}
+    .membership-card{border:1px solid var(--line,#dce4e6);border-radius:12px;background:#fff;padding:22px;display:flex;flex-direction:column;gap:10px;min-width:0}
+    .membership-card h3,.membership-card p{margin:0}.membership-card .tier-fee{font-size:2rem;line-height:1.1;font-weight:750;color:var(--ink,#183144)}.tier-fee small{font-size:.78rem;font-weight:500}.tier-saving{font-weight:750;color:var(--teal,#087e7d)}.membership-card .outline{margin-top:auto;align-self:flex-start}
+    .tariff-scroll{overflow-x:auto;margin:16px 0 20px;border:1px solid var(--line,#dce4e6);border-radius:10px;background:#fff}.tariff-table{border-collapse:collapse;width:100%;min-width:640px;text-align:left;font-variant-numeric:tabular-nums}.tariff-table th,.tariff-table td{padding:12px 14px;border-bottom:1px solid var(--line,#dce4e6);vertical-align:top}.tariff-table th{background:#eef3f4;color:#183144;font-size:.86rem}.tariff-table tbody tr:last-child td{border-bottom:0}.tariff-table td:nth-child(n+3),.tariff-table th:nth-child(n+3){text-align:right;white-space:nowrap}.tariff-note{font-size:.91rem;color:var(--ink,#183144);max-width:900px}.delivery-tariff-grid{display:grid;grid-template-columns:1fr;gap:24px;margin-top:24px}.delivery-tariff-grid .tariff-table{min-width:0}.delivery-tariff-grid th:last-child,.delivery-tariff-grid td:last-child{text-align:right;white-space:nowrap}.delivery-tariff-grid h3{margin:0 0 6px}.delivery-tariff-grid p{margin:0 0 8px}#membership,#trade-pricing,#delivery-prices{scroll-margin-top:100px}
+    @media(min-width:38rem){.membership-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:62rem){.membership-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.delivery-tariff-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
   
 </head>
@@ -182,6 +189,7 @@ p { line-height: 1.55; }
       <a class="button account-link" href="https://ftn-suite-production.up.railway.app/products/trade/">Trade sign in</a>
       <nav class="main-nav" aria-label="Main navigation">
         <a href="#flooring">Flooring</a>
+        <a href="#membership">Memberships</a>
         <a href="#delivery">Delivery</a>
         <a href="#about">About FTN</a>
         <a href="#trade-partners">Trade partners</a>
@@ -219,6 +227,33 @@ p { line-height: 1.55; }
       </div>
     </section>
 
+    <section class="wrap public-section" id="membership" aria-labelledby="membership-title">
+      <h2 id="membership-title">FTN trade memberships</h2>
+      <p>One standard trade tariff. Four purchasing levels. Choose the membership that suits your business; independent retailers remain in control of their own selling prices.</p>
+      <div class="membership-grid">
+        <article class="membership-card"><h3>Non-member</h3><p class="tier-fee">£0<small> / month ex VAT</small></p><p class="tier-saving">Standard trade prices</p><p>Trade access without a monthly subscription.</p><a class="outline" href="mailto:enquiries@ftndistribution.co.uk?subject=FTN%20Non-member%20trade%20membership">Enquire</a></article>
+        <article class="membership-card"><h3>Basic</h3><p class="tier-fee">£49<small> / month ex VAT</small></p><p class="tier-saving">5% off eligible trade prices</p><p>For regular trade purchasing.</p><a class="outline" href="mailto:enquiries@ftndistribution.co.uk?subject=FTN%20Basic%20trade%20membership">Enquire</a></article>
+        <article class="membership-card"><h3>Pro</h3><p class="tier-fee">£99<small> / month ex VAT</small></p><p class="tier-saving">10% off eligible trade prices</p><p>Priority delivery scheduling, subject to availability.</p><a class="outline" href="mailto:enquiries@ftndistribution.co.uk?subject=FTN%20Pro%20trade%20membership">Enquire</a></article>
+        <article class="membership-card"><h3>Elite</h3><p class="tier-fee">£199<small> / month ex VAT</small></p><p class="tier-saving">12% off eligible trade prices</p><p>Priority delivery scheduling, selected member offers and account support by arrangement.</p><a class="outline" href="mailto:enquiries@ftndistribution.co.uk?subject=FTN%20Elite%20trade%20membership">Enquire</a></article>
+      </div>
+      <h3 id="trade-pricing">Launch stocked-carpet trade tariff</h3>
+      <p>All carpet prices below are per square metre, excluding VAT. Full-roll prices apply to complete FTN-held rolls; stocked-cut prices apply to cuts from our own roll inventory. These are launch rates, subject to stock availability and confirmed quotations.</p>
+      <div class="tariff-scroll" tabindex="0" role="region" aria-label="Carpet trade prices by membership level">
+        <table class="tariff-table"><thead><tr><th scope="col">Range</th><th scope="col">Order type</th><th scope="col">Non-member</th><th scope="col">Basic</th><th scope="col">Pro</th><th scope="col">Elite</th></tr></thead><tbody>
+          <tr><td>Cormar Apollo Plus</td><td>Full roll</td><td>£8.45</td><td>£8.03</td><td>£7.61</td><td>£7.44</td></tr>
+          <tr><td>Cormar Apollo Plus</td><td>Stocked cut</td><td>£9.45</td><td>£8.98</td><td>£8.51</td><td>£8.32</td></tr>
+          <tr><td>Associated Weavers Brooklyn</td><td>Full roll</td><td>£7.95</td><td>£7.55</td><td>£7.16</td><td>£7.00</td></tr>
+          <tr><td>Associated Weavers Brooklyn</td><td>Stocked cut</td><td>£8.95</td><td>£8.50</td><td>£8.06</td><td>£7.88</td></tr>
+          <tr><td>Associated Weavers Coniston Stanaway</td><td>Full roll</td><td>£7.45</td><td>£7.08</td><td>£6.71</td><td>£6.56</td></tr>
+          <tr><td>Associated Weavers Coniston Stanaway</td><td>Stocked cut</td><td>£8.45</td><td>£8.03</td><td>£7.61</td><td>£7.44</td></tr>
+          <tr><td>Associated Weavers Hudson</td><td>Full roll</td><td>£11.95</td><td>£11.35</td><td>£10.76</td><td>£10.52</td></tr>
+          <tr><td>Associated Weavers Hudson</td><td>Stocked cut</td><td>£13.45</td><td>£12.78</td><td>£12.11</td><td>£11.84</td></tr>
+        </tbody></table>
+      </div>
+      <p class="tariff-note">Membership discounts are calculated from the non-member price on eligible FTN-stocked products and rounded to the nearest penny per m². Manufacturer-ordered products, third-party consignments, clearance, delivery and additional services are separately priced unless expressly included. Discounts do not stack. Membership does not automatically confer credit terms. Live availability, other product lines and final prices are confirmed in your trade account or quotation. FTN trade membership is separate from FTN Flow software subscription levels.</p>
+      <p><a class="outline" href="#delivery-prices">View delivery charges</a></p>
+    </section>
+
     <section class="account-strip" id="delivery" aria-labelledby="delivery-title">
       <div class="wrap public-section service-grid">
         <div>
@@ -231,6 +266,15 @@ p { line-height: 1.55; }
           <p>Keep product selections, purchase orders and job details together in your company’s workspace.</p>
           <a class="outline" href="https://ftn-suite-production.up.railway.app/">Open FTN Flow</a>
         </div>
+      </div>
+    </section>
+
+    <section class="wrap public-section" id="delivery-prices" aria-labelledby="delivery-prices-title">
+      <h2 id="delivery-prices-title">Delivery charges</h2>
+      <p>Separate trade and consumer delivery tariffs reflect the different services provided by FTN Distribution &amp; Logistics and its Flooring Outlet trading brand.</p>
+      <div class="delivery-tariff-grid">
+        <article><h3>FTN trade delivery</h3><p>All prices exclude VAT.</p><div class="tariff-scroll" role="region" aria-label="Delivery tariff"><table class="tariff-table"><thead><tr><th scope="col">Service</th><th scope="col">Charge</th></tr></thead><tbody><tr><td>Warehouse collection</td><td>Free</td></tr><tr><td>Scheduled local delivery — under £75</td><td>£9.95</td></tr><tr><td>Scheduled local delivery — £75–£149.99</td><td>£5.95</td></tr><tr><td>Scheduled local delivery — £150 or more</td><td>Free</td></tr><tr><td>Urgent dedicated delivery</td><td>From £19.95</td></tr><tr><td>Oversized, pallet or specialist two-person delivery</td><td>By quotation</td></tr></tbody></table></div><p class="tariff-note">Initial scheduled local service within 25 miles of the FTN warehouse, subject to route, capacity and availability. Thresholds use the discounted goods subtotal excluding VAT; delivery charges are the same across all membership levels.</p></article>
+        <article><h3>Flooring Outlet consumer delivery</h3><p>All prices include VAT.</p><div class="tariff-scroll" role="region" aria-label="Delivery tariff"><table class="tariff-table"><thead><tr><th scope="col">Service</th><th scope="col">Charge</th></tr></thead><tbody><tr><td>Standard scheduled delivery</td><td>£24.95</td></tr><tr><td>Standard scheduled delivery — orders over £350</td><td>Free</td></tr><tr><td>Two-person property delivery</td><td>£39.95</td></tr><tr><td>Urgent delivery</td><td>From £49.95</td></tr></tbody></table></div><p class="tariff-note">Free delivery applies only to eligible standard scheduled orders. Route, capacity, access and special handling are subject to confirmation; extra services or delivery outside the local area may require a quotation.</p></article>
       </div>
     </section>
 
@@ -308,7 +352,10 @@ p { line-height: 1.55; }
       <nav aria-label="Website links">
         <strong>Explore FTN</strong>
         <a href="#flooring">Flooring ranges</a>
+        <a href="#membership">Trade memberships</a>
+        <a href="#trade-pricing">Trade pricing</a>
         <a href="#delivery">Delivery services</a>
+        <a href="#delivery-prices">Delivery charges</a>
         <a href="#about">About FTN</a>
         <a href="#trade-partners">Trade partner commitment</a>
         <a href="#outlet-partnership">Flooring Outlet partnership</a>
