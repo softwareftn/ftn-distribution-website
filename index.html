@@ -154,6 +154,23 @@ p { line-height: 1.55; }
 @media (min-width: 62rem) {
   .footer-grid { grid-template-columns: 1.15fr .8fr .9fr 1.15fr; }
 }
+/* Trade partner commitments and shared surplus stock route */
+.trade-partner-section { background: var(--paper); border-block: 1px solid var(--line); }
+.trade-partner-section .section-lede { max-width: 72ch; }
+.partner-commitments { display: grid; gap: .75rem; list-style: none; padding: 0; margin: 1.5rem 0; }
+.partner-commitments li { padding: 1rem 1.15rem; border: 1px solid var(--line); border-radius: .55rem; background: #fff; line-height: 1.55; color: var(--muted); }
+.partner-commitments strong { display: block; color: var(--ink); margin-bottom: .3rem; }
+.partner-objective { font-weight: 650; margin-bottom: 0; }
+.outlet-partnership .section-lede { max-width: 82ch; }
+.partner-grid { display: grid; gap: .85rem; margin-block: 1.5rem; }
+.partner-panel { padding: clamp(1rem, 3vw, 1.5rem); border: 1px solid var(--line); border-radius: .55rem; background: var(--paper); }
+.partner-panel p { margin-block: .6rem 0; }
+.partner-subsection { margin-block: 2rem; }
+.partner-subsection p { max-width: 85ch; }
+.partner-subsection:last-child { margin-bottom: 0; }
+@media (min-width: 38rem) {
+  .partner-commitments, .partner-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 </style>
   
 </head>
@@ -167,6 +184,7 @@ p { line-height: 1.55; }
         <a href="#flooring">Flooring</a>
         <a href="#delivery">Delivery</a>
         <a href="#about">About FTN</a>
+        <a href="#trade-partners">Trade partners</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -216,6 +234,57 @@ p { line-height: 1.55; }
       </div>
     </section>
 
+    <section class="trade-partner-section" id="trade-partners" aria-labelledby="trade-partner-title">
+      <div class="wrap public-section">
+        <h2 id="trade-partner-title">FTN Trade Partner Commitment</h2>
+        <p class="section-lede"><strong>Your business. Your customers. Our support.</strong></p>
+        <p>FTN Distribution &amp; Logistics is committed to supporting the growth, profitability and independence of flooring retailers, contractors and professional fitters.</p>
+        <p>Our trade partners benefit from the following commitments:</p>
+        <ul class="partner-commitments">
+          <li><strong>Customer protection:</strong> We will not use trade order information to solicit your customers.</li>
+          <li><strong>Commercial confidentiality:</strong> Your purchasing history, customer information and commercially sensitive data will remain protected.</li>
+          <li><strong>Neutral fulfilment:</strong> Unbranded delivery and retailer-specific paperwork are available by arrangement.</li>
+          <li><strong>Retail independence:</strong> You retain complete control over your retail pricing, customer relationships and business identity.</li>
+          <li><strong>Competitive purchasing:</strong> Trade pricing is based on commercially justified purchasing volumes, payment terms and service requirements.</li>
+          <li><strong>Product protection:</strong> Selected trade-exclusive collections will not be offered through our consumer retail channels.</li>
+          <li><strong>Fair stock allocation:</strong> Stock reservations and confirmed orders will be respected regardless of the sales channel.</li>
+          <li><strong>Transparency:</strong> We maintain clear operational distinctions between our wholesale and consumer retail activities.</li>
+        </ul>
+        <p class="partner-objective">Our objective is to help independent flooring businesses become more competitive, more efficient and more profitable.</p>
+      </div>
+    </section>
+
+    <section class="wrap public-section outlet-partnership" id="outlet-partnership" aria-labelledby="outlet-partnership-title">
+      <h2 id="outlet-partnership-title">Flooring Outlet: a shared opportunity for the trade</h2>
+      <p class="section-lede">Flooring Outlet is the consumer-facing trading brand of FTN Distribution &amp; Logistics. Its purpose is to make flooring more accessible while giving independent flooring retailers, contractors and professional floor layers an additional route to market for surplus stock, discontinued lines, roll ends and remnants.</p>
+      <p>Rather than valuable storage space being occupied by slow-moving flooring, the Outlet model helps trade partners turn surplus stock into sales. Partners retain control of the asking price of their own stock, and Flooring Outlet earns an agreed commission when the goods sell.</p>
+      <div class="partner-grid">
+        <article class="partner-panel">
+          <h3>Stock held by FTN</h3>
+          <p>By prior arrangement, partners can send suitable remnants, roll ends and surplus flooring to FTN for storage and sale through Flooring Outlet. The commission reflects the additional receiving, storage, handling and fulfilment services required.</p>
+        </article>
+        <article class="partner-panel">
+          <h3>Stock held by the trade partner</h3>
+          <p>Partners can keep the flooring at their own premises and submit the product information digitally for listing. The commission reflects the listing and sales service without FTN holding the stock. Collection or delivery arrangements are agreed separately.</p>
+        </article>
+      </div>
+      <p>Commission terms, stock availability, fulfilment arrangements and responsibilities will be agreed before a listing is accepted. In either model, trade partners set their own asking prices; FTN does not require them to surrender control of their retail pricing.</p>
+      <div class="partner-subsection" id="outlet-trade-counter">
+        <h3>FTN stock and trade counter</h3>
+        <p>Alongside stock supplied by trade partners, Flooring Outlet offers a route to market for FTN's own stock. Professional fitters and other trade customers can also use the Outlet as a trade counter for available flooring and fitting supplies, subject to availability and applicable trade terms. Confirmed trade reservations are respected across both sales channels.</p>
+      </div>
+      <div class="partner-subsection" id="product-conversion">
+        <h3>Product naming and transparency</h3>
+        <p>Where appropriate and permitted, flooring offered through Flooring Outlet may be sold under Outlet-specific range and colour names. To ensure transparency for trade partners, FTN will make a product conversion list available through FTN as rebranded lines are introduced, identifying the corresponding manufacturer, original range and colour. Selected trade-exclusive collections will remain protected from consumer-channel sales.</p>
+        <a class="text-link" href="mailto:enquiries@ftndistribution.co.uk?subject=Flooring%20Outlet%20product%20conversion%20list">Enquire about the product conversion list</a>
+      </div>
+      <div class="partner-subsection">
+        <h3>Offer your surplus flooring</h3>
+        <p>To discuss listing stock, send FTN the manufacturer and range, colour, width and length, quantity, condition, photographs, asking price and whether you wish to retain the stock or arrange for FTN to hold it.</p>
+        <a class="button" href="mailto:enquiries@ftndistribution.co.uk?subject=Flooring%20Outlet%20surplus%20stock%20enquiry">Submit a surplus stock enquiry</a>
+      </div>
+    </section>
+
     <section class="wrap public-section service-grid" id="about" aria-labelledby="about-title">
       <div>
         <h2 id="about-title">About Flooring Trade Network</h2>
@@ -241,6 +310,8 @@ p { line-height: 1.55; }
         <a href="#flooring">Flooring ranges</a>
         <a href="#delivery">Delivery services</a>
         <a href="#about">About FTN</a>
+        <a href="#trade-partners">Trade partner commitment</a>
+        <a href="#outlet-partnership">Flooring Outlet partnership</a>
       </nav>
       <nav aria-label="Trade services">
         <strong>Trade services</strong>
